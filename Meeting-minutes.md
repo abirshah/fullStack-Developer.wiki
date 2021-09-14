@@ -1,18 +1,18 @@
 # Meeting with Stakeholder: [Wednesday, September 8 @12-1 pm]
-**Attendee:
+**Attendee:**
 -Jacques
 -Andres
 -Martin
 -Shah
 -Hasan
 -Deep
-**Discussion:
+**Discussion:**
 -Clarification of some project requirements.
 -Use of projects in different real-life applications.
 -Technologies can be used for project development.
 **Project management process.
 -Stakeholder responsibility and liability limitations.
 -Project sprint and delivery timeline.
-**Task and Assignee:
+**Task and Assignee:**
 [Shah]: Send an email with documents need to be signed by stakeholder.
 [Andres]: Prepare project requirement document and sent to the capstone project team.
