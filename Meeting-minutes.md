@@ -2,21 +2,21 @@
 
 **Attendee:**
 
--Jacques
--Andres
--Martin
--Shah
--Hasan
--Deep
+- Jacques
+- Andres
+- Martin
+- Shah
+- Hasan
+- Deep
 
 **Discussion:**
 
--Clarification of some project requirements.
--Use of projects in different real-life applications.
--Technologies can be used for project development.
+- Clarification of some project requirements.
+- Use of projects in different real-life applications.
+- Technologies can be used for project development.
 **Project management process.
--Stakeholder responsibility and liability limitations.
--Project sprint and delivery timeline.
+- Stakeholder responsibility and liability limitations.
+- Project sprint and delivery timeline.
 
 **Task and Assignee:**
 
