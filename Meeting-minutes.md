@@ -20,5 +20,5 @@
 
 **Task and Assignee:**
 
-[Shah]: Send an email with documents need to be signed by stakeholder.<be>
+[Shah]: Send an email with documents need to be signed by stakeholder.<br>
 [Andres]: Prepare project requirement document and sent to the capstone project team.
