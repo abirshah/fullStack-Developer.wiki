@@ -37,8 +37,9 @@ All the team members attended the meeting except  Ahamed Haffoudah
 - Go over sprint 1 pdf submission doc.
 
 **Task and Assignee:**
+
 [Everybody]: User stories backlog.<br>
-[Shah, Rakimul]: Software Architecture document.
-[Deep, Jamal, Mike]: UI prototype, personas.
-[Hasan, Badr, Ahmed]: Testing infrastructure.
-[Marieme]: Start with Sprint 1 summary pdf submission document.
+[Shah, Rakimul]: Software Architecture document.<be>
+[Deep, Jamal, Mike]: UI prototype, personas.<br>
+[Hasan, Badr, Ahmed]: Testing infrastructure.<be>
+[Marieme]: Start with Sprint 1 summary pdf submission document.<br>
