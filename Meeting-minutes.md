@@ -39,7 +39,7 @@ All the team members attended the meeting except  Ahamed Haffoudah
 **Task and Assignee:**
 
 [Everybody]: User stories backlog.<br>
-[Shah, Rakimul]: Software Architecture document.<be>
+[Shah, Rakimul]: Software Architecture document.<br>
 [Deep, Jamal, Mike]: UI prototype, personas.<br>
-[Hasan, Badr, Ahmed]: Testing infrastructure.<be>
+[Hasan, Badr, Ahmed]: Testing infrastructure.<br>
 [Marieme]: Start with Sprint 1 summary pdf submission document.<br>
