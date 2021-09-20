@@ -22,3 +22,23 @@
 
 [Shah]: Send an email with documents need to be signed by stakeholder.<br>
 [Andres]: Prepare project requirement document and sent to the capstone project team.
+
+# Meeting with Team: [ Thursday, September 16 @ 9-10 pm]
+
+**Attendee:**
+All the team members attended the meeting except  Ahamed Haffoudah
+
+**Discussion:**
+- Overview of the project( User story, Epic, story points, planning poker).
+- Sprint task breakdown.
+- Sprint task distribution among teammates.
+- Github workflow and convention.
+- Jira and Github sync.
+- Go over sprint 1 pdf submission doc.
+
+**Task and Assignee:**
+[Everybody]: User stories backlog.<br>
+[Shah, Rakimul]: Software Architecture document.
+[Deep, Jamal, Mike]: UI prototype, personas.
+[Hasan, Badr, Ahmed]: Testing infrastructure.
+[Marieme]: Start with Sprint 1 summary pdf submission document.
