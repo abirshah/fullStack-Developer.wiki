@@ -1,4 +1,4 @@
-#Meeting : [ Thursday, September 16 @ 9-10 pm]
+# Meeting : [ Thursday, September 16 @ 9-10 pm]
    1. Overview of the project( User story, Epic, story points, planning poker).<br>
    2. Sprint task breakdown. 
    3. Sprint task distribution among teammates.
