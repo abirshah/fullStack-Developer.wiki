@@ -43,3 +43,24 @@ All the team members attended the meeting except  Ahamed Haffoudah
 [Deep, Jamal, Mike]: UI prototype, personas.<br>
 [Hasan, Badr, Ahmed]: Testing infrastructure.<br>
 [Marieme]: Start with Sprint 1 summary pdf submission document.<br>
+
+# Meeting with Team: [ Monday, September 20 @ 5-5:30 pm]
+
+**Attendee:**
+Shah, Rakimul, Jamal, Deep, Marieme, Badar
+
+**Discussion:**
+- Brainstorm the project requirements.
+- Discuss the assigned task progress.
+
+
+# Meeting with Stakeholder: [Tuesday, September 21 @10-11 am]
+
+**Attendee:**
+Andres, Shah, Rakimul, Hasan
+
+**Discussion:**
+
+- Clarification of some requirements.
+- Datasets and where can we get it.
+- User stories and type of users for the project.
