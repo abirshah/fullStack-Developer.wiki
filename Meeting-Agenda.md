@@ -8,5 +8,5 @@
    7. What do we need to ask stakeholders?
 
 # Meeting : [ Monday, September 20 @ 5 pm -5:30 pm]
-      1. Brainstorm the project requirements.<br>
-      2. Discuss the assigned task progress.
+   1. Brainstorm the project requirements.<br>
+   2. Discuss the assigned task progress.
