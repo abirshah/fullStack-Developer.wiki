@@ -74,7 +74,6 @@ Everybody except Ahmed Haffoudah
 - Review Sprint-2 planning task distribution.
 
 # Last meeting for Sprint-1 with Team: [ Saturday, September 25 @ 5:00 -6:00 pm]
-
 **Attendee:**
 Everyone attended the meeting 🙂 
 **Discussion:**
