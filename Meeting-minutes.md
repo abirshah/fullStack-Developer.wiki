@@ -88,6 +88,7 @@ Everyone attended the meeting 🙂
 - Discussion for PowerPoint demo to the TA.<br>
 - Finalized all the tasks for Sprint-1.
 - What will be the next meeting discussion?
+
 **Task and Assignee:**
 [Everyone]: Research for the project domain and technologies.
 
@@ -97,7 +98,7 @@ Everyone attended the meeting 🙂
 Everyone attended the meeting :slightly_smiling_face:
 
 **Discussion:**
-- PowerPoint by everyone to the TA.,br>
+- PowerPoint by everyone to the TA.<br>
 - Discussion about project grading criteria.
 - Percentage of code coverage expected in the code coverage report.
 - Sprint-2 documentation and implementation.
