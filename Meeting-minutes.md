@@ -89,7 +89,7 @@ Everyone attended the meeting 🙂
 - Finalized all the tasks for Sprint-1.
 - What will be the next meeting discussion?
 
-**Task and Assignee:**
+**Task and Assignee:**<br>
 [Everyone]: Research for the project domain and technologies.
 
 # Meeting with Professor's Teaching Assistant: [ Monday, September 27 @ 4:30 -5:30 pm]
