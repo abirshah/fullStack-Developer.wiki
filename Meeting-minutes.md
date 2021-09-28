@@ -66,16 +66,24 @@ Andres, Shah, Rakimul, Hasan
 - User stories and type of users for the project.
 
 # Meeting with Team: [ Thursday, September 23 @ 7:30-8:30 pm]
+
+
 **Attendee:**
 Everybody except Ahmed Haffoudah
+
+
 **Discussion:**
 - Check assigned task progress.<br>
 - Discussion PowerPoint presentation content.
 - Review Sprint-2 planning task distribution.
 
 # Last meeting for Sprint-1 with Team: [ Saturday, September 25 @ 5:00 -6:00 pm]
+
+
 **Attendee:**
 Everyone attended the meeting 🙂 
+
+
 **Discussion:**
 - Discussion for PowerPoint demo to the TA.<br>
 - Finalized all the tasks for Sprint-1.
