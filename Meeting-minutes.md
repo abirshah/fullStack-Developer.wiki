@@ -64,3 +64,33 @@ Andres, Shah, Rakimul, Hasan
 - Clarification of some requirements.
 - Datasets and where can we get it.
 - User stories and type of users for the project.
+
+# Meeting with Team: [ Thursday, September 23 @ 7:30-8:30 pm]
+**Attendee:**
+Everybody except Ahmed Haffoudah
+**Discussion:**
+- Check assigned task progress.<br>
+- Discussion PowerPoint presentation content.
+- Review Sprint-2 planning task distribution.
+
+# Last meeting for Sprint-1 with Team: [ Saturday, September 25 @ 5:00 -6:00 pm]
+
+**Attendee:**
+Everyone attended the meeting 🙂 
+**Discussion:**
+- Discussion for PowerPoint demo to the TA.<br>
+- Finalized all the tasks for Sprint-1.
+- What will be the next meeting discussion?
+**Task and Assignee:**
+[Everyone]: Research for the project domain and technologies.
+
+# Meeting with Professor's Teaching Assistant: [ Monday, September 27 @ 4:30 -5:30 pm]
+
+**Attendee:**
+Everyone attended the meeting :slightly_smiling_face:
+
+**Discussion:**
+- PowerPoint by everyone to the TA.,br>
+- Discussion about project grading criteria.
+- Percentage of code coverage expected in the code coverage report.
+- Sprint-2 documentation and implementation.
