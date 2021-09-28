@@ -17,3 +17,18 @@
    3. Assign team members for Sprint 2 task.
    4. Discussion about Sprint 1 PowerPoint presentation.
    5. Project technology and research.
+
+# Meeting : [ Thursday, September 23 @ 7:30 pm - 8:30 pm]
+     1. Assigned task progress.<br>
+     2. Plan for Sprint 2 and task breakdown.
+     3. Assign team members for Sprint 2 task.
+     4. Discussion about Sprint 1 PowerPoint presentation.
+     5. Project technology and research.
+
+# Meeting : [ Saturday, September 25 @ 5:00 pm - 6:00 pm]
+     1. Task progress.<br>
+     2. Discuss unfinished tasks.
+     3. Who will be presenting which part in the demo.
+
+# Meeting with TA : [Monday, September 27 @ 4:30 pm - 5:30 pm ]
+    1. Fill in the rest slides as I did
