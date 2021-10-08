@@ -135,8 +135,8 @@ Everyone attended the meeting :slightly_smiling_face:
 **Task and Assignee:**
 
 [Everyone]: Research for the project technologies, external libraries and fill the Technology Research template.<br>
-[Hasah, Deep]: Component diagram.
-[Jamal, Mike]: Class diagram.
-[Shah, Marieme]: Design pattern.
-[Ahmed, Badr]: Quality assurance tools.
+[Hasah, Deep]: Component diagram.<br>
+[Jamal, Mike]: Class diagram.<br>
+[Shah, Marieme]: Design pattern.<br>
+[Ahmed, Badr]: Quality assurance tools.<br>
 [Rakimul]: Finish the rest of the user stories points and Sprint#2 retrospective.
