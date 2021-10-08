@@ -102,3 +102,20 @@ Everyone attended the meeting :slightly_smiling_face:
 - Discussion about project grading criteria.
 - Percentage of code coverage expected in the code coverage report.
 - Sprint-2 documentation and implementation.
+
+
+## Meeting with Stakeholder: [Tursday, September 30 @10-11 am]
+
+**Attendee:**
+
+Andres, Shah, Rakimul, Hasan, Ahmed, Deep, Mike
+
+**Discussion:**
+
+- Some of the corrections for Sprint-1 documentation
+- Project technology research.
+- Google Colab use for GPU.
+
+**Task and Assignee:**
+
+[Everyone]: Research for project technologies and discuss those in the next meeting with stakeholders.
