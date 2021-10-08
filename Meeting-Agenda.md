@@ -32,3 +32,8 @@
 
 # Meeting with TA : [Monday, September 27 @ 4:30 pm - 5:30 pm ]
    1. Fill in the rest slides as I did
+
+# Meeting with team : [Thursday, September 30 @ 7:30 pm - 8:30 pm ]
+   1. Discussion about the technologies, we will be using for the project.
+   2. Datasets for the project.
+   3. Development environment.
