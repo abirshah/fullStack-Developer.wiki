@@ -155,7 +155,7 @@ Andres, Shah, Badr, Deep, Mike, Marieme
  Define project potential roadmap
 
 ## Meeting  with Team: [ Thursday, September 7 @ 7:30 -8:30 pm]
-**Attendee:*8
+**Attendee:**
 Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal.
 
 **Discussion:**
