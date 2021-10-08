@@ -14,7 +14,7 @@
 - Clarification of some project requirements.
 - Use of projects in different real-life applications.
 - Technologies can be used for project development.
-**Project management process.
+- Project management process.
 - Stakeholder responsibility and liability limitations.
 - Project sprint and delivery timeline.
 
@@ -119,3 +119,24 @@ Andres, Shah, Rakimul, Hasan, Ahmed, Deep, Mike
 **Task and Assignee:**
 
 [Everyone]: Research for project technologies and discuss those in the next meeting with stakeholders.
+
+## Meeting  with Team: [ Thursday, September 30 @ 7:30 -8:30 pm]
+
+**Attendee:**
+
+Everyone attended the meeting :slightly_smiling_face:
+
+**Discussion:**
+
+- Research progress.
+- Task distribution for Sprint-2.
+- Research template to fill.
+
+**Task and Assignee:**
+
+[Everyone]: Research for the project technologies, external libraries and fill the Technology Research template.<br>
+[Hasah, Deep]: Component diagram.
+[Jamal, Mike]: Class diagram.
+[Shah, Marieme]: Design pattern.
+[Ahmed, Badr]: Quality assurance tools.
+[Rakimul]: Finish the rest of the user stories points and Sprint#2 retrospective.
