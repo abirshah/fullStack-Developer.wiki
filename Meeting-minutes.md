@@ -140,3 +140,31 @@ Everyone attended the meeting :slightly_smiling_face:
 [Shah, Marieme]: Design pattern.<br>
 [Ahmed, Badr]: Quality assurance tools.<br>
 [Rakimul]: Finish the rest of the user stories points and Sprint#2 retrospective.
+
+
+## Meeting with Stakeholder: [Tursday, October 7  @10-11 am]
+**Attendee:**
+Andres, Shah, Badr, Deep, Mike, Marieme
+
+**Discussion:**
+
+- Technology research document presentation.
+- Discussion about technology selection( Pros and Cons)
+
+**Task and Assignee:**
+ Define project potential roadmap
+
+## Meeting  with Team: [ Thursday, September 7 @ 7:30 -8:30 pm]
+**Attendee:*8
+Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal.
+
+**Discussion:**
+- Implementation task.
+- Issues with environment setup.
+- Focus on different parts of the project.
+
+**Task and Assignee:**
+
+[Hasah, Deep, Jamal]: Video streaming with RasberryPI.<br>
+[Mike, Badr, Ahmed]: Mobile App.<br>
+[Shah, Marieme, Rakimul]: Object detection and training model.
