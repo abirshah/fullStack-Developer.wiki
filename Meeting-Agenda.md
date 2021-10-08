@@ -37,3 +37,11 @@
    1. Discussion about the technologies, we will be using for the project.
    2. Datasets for the project.
    3. Development environment.
+
+# Meeting with the team : [Thursday, October 7th @ 7:30 pm - 8:30 pm]
+   1. Implementation task.
+   2. Discuss mobile technology.
+   3. Environment setup.
+   4. Data Training
+   6. Mobile App development
+   7. Video streaming with RasberryPI
