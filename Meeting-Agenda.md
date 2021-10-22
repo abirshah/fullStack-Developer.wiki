@@ -61,6 +61,6 @@
    2. Select backend requirements to start working.
 
 # Team meeting [Thursday, October 21 @ 7:30 pm to 8:30 pm]
-    1. Assigned task progress.
-    2. today's discussion with stakeholders. 
-    3. Testing plan. (Code coverage, Unit testing)
+   1. Assigned task progress.
+   2. today's discussion with stakeholders. 
+   3. Testing plan. (Code coverage, Unit testing)
