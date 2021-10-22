@@ -188,7 +188,7 @@ Andres, Shah, Deep, Mike, Rakimul
 - Working on different parts of the project simultaneously.
 - Clarification of some project requirements.
 
-**Task and Assignee:**
+**Task and Assignee:**<br>
  [Andres]: Docs for the parts of the project can work simultaneously. (edited) 
 
 
@@ -202,6 +202,6 @@ Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal, Hasan.
 - Issues with Google Colab for training model.
 
 **Task and Assignee:**
-[Hasah, Jamal, Mike, Rakimul]: Backend, Server, Database, Web application.
+[Hasah, Jamal, Mike, Rakimul]: Backend, Server, Database, Web application.<br>
 [Badr, Ahmed]: Mobile App.
 [Shah, Marieme, Deep]: Object detection and training model.
