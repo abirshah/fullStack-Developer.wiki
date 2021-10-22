@@ -186,7 +186,8 @@ Andres, Shah, Deep, Mike, Rakimul
 **Discussion:**
 - Project planning.<br>
 - Working on different parts of the project simultaneously.
-- Clarification of some project requirements,
+- Clarification of some project requirements.
+
 **Task and Assignee:**
  [Andres]: Docs for the parts of the project can work simultaneously. (edited) 
 
@@ -199,6 +200,7 @@ Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal, Hasan.
 - Divide the team with 3-4 people so that the group can focus on different parts of the project.
 - Powerpoint presentation preparation.
 - Issues with Google Colab for training model.
+
 **Task and Assignee:**
 [Hasah, Jamal, Mike, Rakimul]: Backend, Server, Database, Web application.
 [Badr, Ahmed]: Mobile App.
