@@ -154,7 +154,7 @@ Andres, Shah, Badr, Deep, Mike, Marieme
 **Task and Assignee:**
  Define project potential roadmap
 
-## Meeting  with Team: [ Thursday, September 7 @ 7:30 -8:30 pm]
+## Meeting  with Team: [ Thursday, October 7 @ 7:30 -8:30 pm]
 **Attendee:**
 Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal.
 
@@ -168,3 +168,38 @@ Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal.
 [Hasah, Deep, Jamal]: Video streaming with RasberryPI.<br>
 [Mike, Badr, Ahmed]: Mobile App.<br>
 [Shah, Marieme, Rakimul]: Object detection and training model.
+
+## Meeting  with Team: [ Monday, October 11 @ 5:00 -5:30 pm]
+**Attendee:**
+Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal.
+**Discussion:**
+- Implementation task.<br>
+- Review Sprint-2 Requirements
+- User stories to be implemented.
+- Plan for the next team meeting.
+- Yolov4 demo.
+
+
+## Meeting with Stakeholder: [Tursday, October 14  @10-11 am]
+**Attendee:**
+Andres, Shah, Deep, Mike, Rakimul
+**Discussion:**
+- Project planning.<br>
+- Working on different parts of the project simultaneously.
+- Clarification of some project requirements,
+**Task and Assignee:**
+ [Andres]: Docs for the parts of the project can work simultaneously. (edited) 
+
+
+## Meeting  with Team: [ Thursday, October 14 @ 7:30 -8:30 pm]
+**Attendee:**
+Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal, Hasan.
+**Discussion:**
+- Assigned task progress.<br>
+- Divide the team with 3-4 people so that the group can focus on different parts of the project.
+- Powerpoint presentation preparation.
+- Issues with Google Colab for training model.
+**Task and Assignee:**
+[Hasah, Jamal, Mike, Rakimul]: Backend, Server, Database, Web application.
+[Badr, Ahmed]: Mobile App.
+[Shah, Marieme, Deep]: Object detection and training model.
