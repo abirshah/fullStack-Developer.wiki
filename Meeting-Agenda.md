@@ -45,3 +45,22 @@
    4. Data Training
    6. Mobile App development
    7. Video streaming with RasberryPI
+
+# Meeting with team : [Monday, October 11 @ 5:00 pm - 5:30 pm]
+   1. Review Sprint-2 requirements.
+   2. Implementation of user stories.
+
+# Meeting with team : [Thursday: October 14@ 7:30 pm - 8:30 pm]
+   1. Review Sprint-2 task 
+   2. Implementation.
+   3. Sprint-2 planning.
+   4. Discussion about working on parallel components.
+
+# Meeting with team : [Monday, October 18 @ 5:00 pm - 5:30 pm]
+   1. Task for Sprint-2.
+   2. Select backend requirements to start working.
+
+# Team meeting [Thursday, October 21 @ 7:30 pm to 8:30 pm]
+    1. Assigned task progress.
+    2. today's discussion with stakeholders. 
+    3. Testing plan. (Code coverage, Unit testing)
