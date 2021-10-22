@@ -205,3 +205,26 @@ Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal, Hasan.
 [Hasah, Jamal, Mike, Rakimul]: Backend, Server, Database, Web application.<br>
 [Badr, Ahmed]: Mobile App.<br>
 [Shah, Marieme, Deep]: Object detection and training model.
+
+## Meeting  with Team: [ Monday, October 18 @ 5:00 - 5:30 pm]
+**Attendee:**
+Shah, Rakimul, Marieme, Mike, Deep, Jamal, Hasan.
+**Discussion:**
+- Distribute task for Sprint-2.
+- Select requirements to be completed.
+
+## Meeting  with Stakeholder: [ Thursday, October 21 @ 10:00 -11:00]
+**Attendee:**
+Shah, Rakimul, Mike, Deep, Hasan, Andres.
+**Discussion:**
+- Project road map created by stakeholders.<br>
+- Task assigned by stakeholder for each required part.
+- Guidelines for stakeholders requirement priority. 
+
+## Meeting  with Team: [ Thursday, October 21 @ 7:30 -8:30 pm]
+**Attendee:**
+Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal, Ahmed.
+**Discussion:**
+- Task progress.<br>
+- Review with team stakeholder discussion.
+- Unit testing, code coverage. 
