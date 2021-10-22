@@ -203,5 +203,5 @@ Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal, Hasan.
 
 **Task and Assignee:**<br>
 [Hasah, Jamal, Mike, Rakimul]: Backend, Server, Database, Web application.<br>
-[Badr, Ahmed]: Mobile App.
+[Badr, Ahmed]: Mobile App.<br>
 [Shah, Marieme, Deep]: Object detection and training model.
