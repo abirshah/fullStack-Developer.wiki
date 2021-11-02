@@ -228,3 +228,39 @@ Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal, Ahmed.
 - Task progress.<br>
 - Review with team stakeholder discussion.
 - Unit testing, code coverage. 
+
+## Meeting  with Team: [ Wednesday, October 25 @ 5:00 -5:30 pm]
+**Attendee:**
+Shah,Hasan,Marieme, Badr, Mike, Deep,Rakimul.
+**Discussion:**
+- Task progress.<br>
+- Release 1 documentation and grade breakdown.
+- Unit testing, code coverage. 
+- Quality assurance report.
+
+## Meeting  with Team: [ Thursday, October 28 @ 7:30 -8:30 pm]
+**Attendee:**
+Shah, Marieme, Badr, Mike, Deep,Hasan.
+**Discussion:**
+- Task progress.<br>
+- Review with team stakeholder discussion.
+- Documentation.
+
+## Meeting  with Stakeholder: [ Thursday, October 28 @ 10:00 -11:00 am]
+**Attendee:**
+Shah, Badr, Mike, Deep, Hasan, Andres.
+**Discussion:**
+- Task progress.<br>
+- Expectation for next meeting.
+
+
+## Meeting  with Team: [ Monday, November 1 @ 5:00 -5:30 pm]
+**Attendee:**
+Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Hasan.
+**Discussion:**
+- Task progress.<br>
+- Quality assurance report demo.
+- Unit testing, code coverage. 
+- Documentation progress.
+ 
+ 
