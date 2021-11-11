@@ -1,4 +1,4 @@
-**PR Review Template**
+# PR Review Template**
   ### DoD
   - [ ] Documentation present for every component and function
   - [ ] Unit and snapshot tests are implemented for every component and function
@@ -30,5 +30,5 @@ If applicable, add screenshots to help explain your problem.
    [ ] Fix it later<br>
    [ ] Ignore it<br>
 
-**3Additional context**<br>
+**Additional context**<br>
 Add any other context about the problem here.
