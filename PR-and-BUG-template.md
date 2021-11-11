@@ -7,7 +7,7 @@
   - [ ] All commits linked to Jira ticket.
 
 
-**Bug Template**<br>
+#Bug Template<br>
 
  ###Describe the bug**<br>
     A clear and concise description of what the bug is.
