@@ -1,6 +1,6 @@
 # PR Review Template
   ### DoD
-  - [ ] Documentation present for every component and function
+  - [x] Documentation present for every component and function
   - [ ] Unit and snapshot tests are implemented for every component and function
   - [ ] All unit tests pass
   - [ ] Implementation matches the corresponding requirements.
