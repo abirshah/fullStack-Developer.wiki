@@ -1,33 +1,33 @@
 **PR Review Template**
-### DoD
-- [ ] Documentation present for every component and function
-- [ ] Unit and snapshot tests are implemented for every component and function
-- [ ] All unit tests pass
-- [ ] Implementation matches the corresponding requirements.
-- [ ] All commits linked to Jira ticket.
+  ### DoD
+  - [ ] Documentation present for every component and function
+  - [ ] Unit and snapshot tests are implemented for every component and function
+  - [ ] All unit tests pass
+  - [ ] Implementation matches the corresponding requirements.
+  - [ ] All commits linked to Jira ticket.
 
 
-**Bug Template**
-**Describe the bug**
+**Bug Template**<br>
+**Describe the bug**<br>
 A clear and concise description of what the bug is.
 
-**Steps To Reproduce**
-Steps to reproduce the behavior:
+**Steps To Reproduce**<br>
+Steps to reproduce the behavior:<br>
 1. Go to '...'
 2. Click on '....'
 3. Scroll down to '....'
 4. See an error
 
-**Expected behavior**
+**Expected behavior**<br>
 A clear and concise description of what you expected to happen.
 
-**Screenshots**
+**Screenshots**<br>
 If applicable, add screenshots to help explain your problem.
 
-**Current Strategy**
+**Current Strategy**<br>
 [ ] Fix it now
 [ ] Fix it later
 [ ] Ignore it
 
-**Additional context**
+**Additional context**<br>
 Add any other context about the problem here.
