@@ -1,4 +1,4 @@
-# PR Review Template**
+# PR Review Template
   ### DoD
   - [ ] Documentation present for every component and function
   - [ ] Unit and snapshot tests are implemented for every component and function
