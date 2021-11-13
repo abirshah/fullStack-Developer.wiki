@@ -73,6 +73,7 @@ Everybody except Ahmed Haffoudah
 
 
 **Discussion:**
+
 - Check assigned task progress.<br>
 - Discussion PowerPoint presentation content.
 - Review Sprint-2 planning task distribution.
@@ -85,6 +86,7 @@ Everyone attended the meeting 🙂
 
 
 **Discussion:**
+
 - Discussion for PowerPoint demo to the TA.<br>
 - Finalized all the tasks for Sprint-1.
 - What will be the next meeting discussion?
@@ -98,6 +100,7 @@ Everyone attended the meeting 🙂
 Everyone attended the meeting :slightly_smiling_face:
 
 **Discussion:**
+
 - PowerPoint by everyone to the TA.<br>
 - Discussion about project grading criteria.
 - Percentage of code coverage expected in the code coverage report.
@@ -143,7 +146,9 @@ Everyone attended the meeting :slightly_smiling_face:
 
 
 ## Meeting with Stakeholder: [Tursday, October 7  @10-11 am]
+
 **Attendee:**
+
 Andres, Shah, Badr, Deep, Mike, Marieme
 
 **Discussion:**
@@ -155,10 +160,13 @@ Andres, Shah, Badr, Deep, Mike, Marieme
  Define project potential roadmap
 
 ## Meeting  with Team: [ Thursday, October 7 @ 7:30 -8:30 pm]
+
 **Attendee:**
 Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal.
 
+
 **Discussion:**
+
 - Implementation task.
 - Issues with environment setup.
 - Focus on different parts of the project.
@@ -170,9 +178,13 @@ Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal.
 [Shah, Marieme, Rakimul]: Object detection and training model.
 
 ## Meeting  with Team: [ Monday, October 11 @ 5:00 -5:30 pm]
+
 **Attendee:**
+
 Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal.
+
 **Discussion:**
+
 - Implementation task.<br>
 - Review Sprint-2 Requirements
 - User stories to be implemented.
@@ -181,9 +193,13 @@ Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal.
 
 
 ## Meeting with Stakeholder: [Tursday, October 14  @10-11 am]
+
 **Attendee:**
+
 Andres, Shah, Deep, Mike, Rakimul
+
 **Discussion:**
+
 - Project planning.<br>
 - Working on different parts of the project simultaneously.
 - Clarification of some project requirements.
@@ -193,9 +209,13 @@ Andres, Shah, Deep, Mike, Rakimul
 
 
 ## Meeting  with Team: [ Thursday, October 14 @ 7:30 -8:30 pm]
+
 **Attendee:**
+
 Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal, Hasan.
+
 **Discussion:**
+
 - Assigned task progress.<br>
 - Divide the team with 3-4 people so that the group can focus on different parts of the project.
 - Powerpoint presentation preparation.
@@ -207,57 +227,85 @@ Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal, Hasan.
 [Shah, Marieme, Deep]: Object detection and training model.
 
 ## Meeting  with Team: [ Monday, October 18 @ 5:00 - 5:30 pm]
+
 **Attendee:**
+
 Shah, Rakimul, Marieme, Mike, Deep, Jamal, Hasan.
+
 **Discussion:**
+
 - Distribute task for Sprint-2.
 - Select requirements to be completed.
 
 ## Meeting  with Stakeholder: [ Thursday, October 21 @ 10:00 -11:00]
+
 **Attendee:**
+
 Shah, Rakimul, Mike, Deep, Hasan, Andres.
+
 **Discussion:**
+
 - Project road map created by stakeholders.<br>
 - Task assigned by stakeholder for each required part.
 - Guidelines for stakeholders requirement priority. 
 
 ## Meeting  with Team: [ Thursday, October 21 @ 7:30 -8:30 pm]
+
 **Attendee:**
+
 Shah, Rakimul, Marieme, Badr, Mike, Deep, Jamal, Ahmed.
+
 **Discussion:**
+
 - Task progress.<br>
 - Review with team stakeholder discussion.
 - Unit testing, code coverage. 
 
 ## Meeting  with Team: [ Wednesday, October 25 @ 5:00 -5:30 pm]
+
 **Attendee:**
+
 Shah,Hasan,Marieme, Badr, Mike, Deep,Rakimul.
+
 **Discussion:**
+
 - Task progress.<br>
 - Release 1 documentation and grade breakdown.
 - Unit testing, code coverage. 
 - Quality assurance report.
 
 ## Meeting  with Team: [ Thursday, October 28 @ 7:30 -8:30 pm]
+
 **Attendee:**
+
 Shah, Marieme, Badr, Mike, Deep,Hasan.
+
 **Discussion:**
+
 - Task progress.<br>
 - Review with team stakeholder discussion.
 - Documentation.
 
 ## Meeting  with Stakeholder: [ Thursday, October 28 @ 10:00 -11:00 am]
+
 **Attendee:**
+
 Shah, Badr, Mike, Deep, Hasan, Andres.
+
 **Discussion:**
+
 - Task progress.<br>
 - Expectation for next meeting.
 
 
 ## Meeting  with Team: [ Monday, November 1 @ 5:00 -5:30 pm]
+
 **Attendee:**
+
 Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Hasan.
+
 **Discussion:**
+
 - Task progress.<br>
 - Quality assurance report demo.
 - Unit testing, code coverage. 
