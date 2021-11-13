@@ -64,3 +64,23 @@
    1. Assigned task progress.
    2. today's discussion with stakeholders. 
    3. Testing plan. (Code coverage, Unit testing)
+
+# Team meeting [Thursday, October 28 @ 7:30 pm to 8:30 pm]
+   1. Assigned task progress.
+   2. Release 1 documentation.
+
+# Team meeting [Monday, November 1 @ 5:00 pm to 5:30 pm]
+    1. Assigned task progress.
+
+# Team meeting [Thursday, November 4 @ 7:30 pm to 8:30 pm]
+   1. Assigned task progress.
+   2. Powerpoint presentation.
+   3. Release 1 report progress.
+   4 If anyone has issues with  Jira and Github workflow.
+
+# Release1 meeting with professor [Monday, November 8 @ 2:30 pm to 3:30 pm]
+   1. Powerpoint presentation.
+
+# Team meeting Thursday, November 11 @ 7:30 pm to 8:30 pm.
+   1. Sprint-4 planning.
+   2. Review professor comments.
