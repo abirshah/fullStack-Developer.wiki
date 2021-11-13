@@ -311,4 +311,61 @@ Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Hasan.
 - Unit testing, code coverage. 
 - Documentation progress.
  
+
+## Meeting  with Team: [ Thursday, November 4 @ 7:30 -8:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Badr, Deep, Jamal, Marieme,Mike.
+
+**Discussion:**
+
+- Task progress.<br>
+- PowerPoint presentation guidelines.
+- Release report correction. 
+- Jira and GitHub workflow recap.
+ 
+
+## Meeting  with Team: [ Saturday, November 6 @ 2:00 -2:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Badr, Deep, Jamal, Marieme, Mike, Ahmed.
+
+**Discussion:**
+
+- Final review for release report.
+- Final review for implementation.
+- Review video demo recordings.
+
+
+## Meeting  with Team: [ Monday, November 8 @ 2:30 -3:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Hasan, Mike, Marieme.
+
+**Discussion:**
+
+- PowerPoint presentation.
+- Q&A with the professor.
+- Professor feedback.
+
+
+## Meeting  with Team: [ Thursday, November 11 @ 7:30 - 8:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Hasan, Mike, Ahmed.
+
+**Discussion:**
+
+- Review professor feedback.
+- Sprint-4 planning.
+- Assign user stories for Sprint-4.
+- Clean up duplicate user stories in the backlog.
+
+ 
+
+ 
  
