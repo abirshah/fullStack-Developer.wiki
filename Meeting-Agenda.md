@@ -70,7 +70,7 @@
    2. Release 1 documentation.
 
 # Team meeting [Monday, November 1 @ 5:00 pm to 5:30 pm]
-    1. Assigned task progress.
+   1. Assigned task progress.
 
 # Team meeting [Thursday, November 4 @ 7:30 pm to 8:30 pm]
    1. Assigned task progress.
