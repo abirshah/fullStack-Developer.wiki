@@ -90,16 +90,16 @@
    2. Database demo.
 
 # Team meeting Thursday, November 18 @ 7:30 pm to 8:30 pm.
-    1. Sprint-4 documentation task progress.
-    2. Backend implementation progress.
+   1. Sprint-4 documentation task progress.
+   2. Backend implementation progress.
 
 # Team meeting Monday, November 22 @ 5:00 pm to 5:30 pm.
-    1. Sprint-4 task progress.
-    2. Review prof's feedback.
+   1. Sprint-4 task progress.
+   2. Review prof's feedback.
 
 # Team meeting Thursday, November 25 @ 7:30 pm to 8:30 pm.
-    1. Sprint-5 planning.
-    2. Implementation task progress.
-    3. Powerpoint presentation guidelines.
-    4. Code review discussions.
+   1. Sprint-5 planning.
+   2. Implementation task progress.
+   3. Powerpoint presentation guidelines.
+   4. Code review discussions.
     5. Sprint-4 report progress.
