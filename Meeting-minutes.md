@@ -20,8 +20,8 @@
 
 **Task and Assignee:**
 
-[Shah]: Send an email with documents need to be signed by stakeholder.<br>
-[Andres]: Prepare project requirement document and sent to the capstone project team.
+[Shah]: Send an email with documents that need to be signed by stakeholders.<br>
+[Andres]: Prepare project requirement document and send to the capstone project team.
 
 # Meeting with Team: [ Thursday, September 16 @ 9-10 pm]
 
@@ -366,6 +366,55 @@ Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Hasan, Mike, Ahmed.
 - Clean up duplicate user stories in the backlog.
 
  
+## Meeting  with Team: [ Monday, November 15 @ 5:00 pm - 5:30 pm]
 
+**Attendee:**
+
+Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Mike, Ahmed.
+
+**Discussion:**
+
+- Project report improvement task.
+- Database implementation.
+
+
+## Meeting  with Team: [ Thursday, November 18 @ 7:30 - 8:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Hasan, Mike, Ahmed.
+
+**Discussion:**
+
+- Sprint-4 reports progress and corrections.
+- Research CI/CD tools.
+- Research performance testing tools.
+- Backend storing detected object video frame task progress.
  
  
+## Meeting  with Team: [ Monday, November 22 @ 7:30 - 8:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Hasan, Mike, Ahmed.
+
+**Discussion:**
+
+- Review professor official feedback.
+- How can we improve based on the professor's feedback.
+- Sprint-4 task progress.
+
+
+## Meeting  with Team: [ Thursday, November 25 @ 7:30 - 8:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Hasan, Mike, Ahmed.
+
+**Discussion:**
+
+- Implementation task progress.
+- Sprint-5 planning.
+- Sprint-4 report progress.
+- Powerpoint slides contents.
+- Code review discussion.
