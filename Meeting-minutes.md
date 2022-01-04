@@ -418,3 +418,45 @@ Shah, Rakimul, Badr, Deep, Jamal, Ahmed, Hasan, Mike, Ahmed.
 - Sprint-4 report progress.
 - Powerpoint slides contents.
 - Code review discussion.
+
+## Meeting  with Team: [ Saturday, November 27 @ 2:00 - 2:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Marieme, Deep, Jamal, Ahmed, Mike.
+
+**Discussion:**
+
+- Final review Sprint-4 report.
+- Review PowerPoint slides.
+- Practice PowerPoint presentation.
+
+## Meeting  with Team: [ Monday, November 29 @ 5:00 - 5:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Badr, Deep, Jamal, Mike, Marieme.
+
+**Discussion:**
+
+- Sprint-5 task distribution.
+- Usability testing tasks.
+- Usability testing potential participants.
+- Update UI prototypes.
+- Research guidance on performance testing.
+
+
+## Meeting  with Ta: [ Thursday, December 2 @ 7:30 - 8:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Deep, Hasan, Mike.
+
+**Discussion:**
+
+- Implementation task progress.
+- Sprint-5 report research progress.
+- User stories status update.
+- Thursday meeting schedule change.
+
+
