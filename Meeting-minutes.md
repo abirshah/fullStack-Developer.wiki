@@ -446,7 +446,7 @@ Shah, Rakimul, Badr, Deep, Jamal, Mike, Marieme.
 - Research guidance on performance testing.
 
 
-## Meeting  with Ta: [ Thursday, December 2 @ 7:30 - 8:30 pm]
+## Meeting  with team: [ Thursday, December 2 @ 7:30 - 8:30 pm]
 
 **Attendee:**
 
@@ -458,5 +458,63 @@ Shah, Rakimul, Deep, Hasan, Mike.
 - Sprint-5 report research progress.
 - User stories status update.
 - Thursday meeting schedule change.
+
+
+## Meeting  with TA: [ Monday, December 6 @ 4:30pm - 5:30 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Deep, Hasan, Mike, Marieme, Badr, Jamal, Ahemd.
+
+**Discussion:**
+
+- Powerpoint presentation.
+- Q&A with TA.
+- TA verified progress regarding TA feedback.
+
+
+## Meeting  with team: [ Thursday, December 9 @ 12:00 - 12:30 pm]
+
+**Attendee:**
+
+Shah, Deep, Hasan, Mike.
+
+**Discussion:**
+
+- Implementation task progress.
+- Sprint-5 report research progress.
+- UI prototype updates.
+- Usability testing task progress.
+- Performance testing research task progress.
+
+
+## Meeting  with team: [ Monday, December 13 @ 5:00pm - 6:00 pm]
+
+**Attendee:**
+
+Shah, Rakimul, Deep, Mike, Marieme.
+
+**Discussion:**
+
+- Sprint-5 report research progress.
+- User stories status update.
+- Usability testing task progress.
+
+
+## Meeting  with team: [ Thursday, December 16 @ 12:00 pm - 12:30 pm]
+
+**Attendee:**
+
+Shah, Deep, Mike.
+
+**Discussion:**
+
+- Sprint-5 report update.
+- User stories task updates.
+- Powerpoint slides contents.
+- Plan for Sprint-6.
+
+
+
 
 
