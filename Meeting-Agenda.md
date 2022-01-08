@@ -102,4 +102,32 @@
    2. Implementation task progress.
    3. Powerpoint presentation guidelines.
    4. Code review discussions.
-    5. Sprint-4 report progress.
+   5. Sprint-4 report progress.
+
+# Team meeting Monday, November 29 @ 5:00 pm to 5:30 pm.
+   1. Sprint-5 task.
+   2. Usability testing participants.
+   3. Release report research.
+
+# Team meeting Thursday, December 2 @ 7:30 pm to 8:30 pm.
+   1. User stories to be completed in the Jira board.
+   2. Research for the sprint-5 report.
+   3. Potential change of Thursday meeting time.
+
+# Meeting with TA Monday, December 6, @ 4:30 pm to 5:30 pm.
+
+# Team meeting Thursday, December 9 @ 12:00 pm to 12:30 pm.
+   1. UI prototype task progress.
+   2. Usability testing questionnaires.
+   3. User stories implementation progress.
+   4. Research for web app and mobile application performance 
+       testing.
+
+# Team meeting Monday, December 13, @ 5:00 pm to 6:00 pm. 
+   1. Usability testing research.
+   2. Report and Implementation task progress.
+
+# Team meeting Thursday, December 16  @ 12:00 pm to 12:30 pm.
+   1. Implementation task progress.
+   2. Powerpoint slides content.
+   3. Sprint-5 report updates.
