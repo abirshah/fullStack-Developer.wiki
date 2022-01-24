@@ -515,6 +515,71 @@ Shah, Deep, Mike.
 - Plan for Sprint-6.
 
 
+## Meeting  with team: [ Saturday, December 18 @ 2:00 pm - 2:30 pm]
 
+**Attendee:**
+
+Shah, Deep, Mike, Mar.
+
+**Discussion:**
+
+- Sprint-5 report a final review.
+- Powerpoint slides final review.
+- Plan for Sprint-6 check with team members.
+
+
+## Meeting  with TA: [ Monday, January 10 @ 4:30 pm - 5:30 pm]
+
+**Attendee:**
+
+Shah, Deep, Mike, Mar, Hasan, Rakimul, Badr, Ahmed, Jamal.
+
+**Discussion:**
+
+- Powerpoint presentation.
+- Q&A with TA.
+- Check PR in template Github.
+- Check Bug report in Github.
+- Usability testing suggestions.
+
+
+## Meeting  with team: [ Thursday, January 13 @ 1:00 pm - 1:30 pm]
+
+**Attendee:**
+
+Shah, Deep, Mike, Mar, Badr, Ahmed, Rakimul, Jamal.
+
+**Discussion:**
+
+- User stories to be completed in Jira
+- Task distributions for Sprint 6
+- Release report task for updating.
+
+
+## Meeting  with team: [ Monday, January 17 @ 5:00 pm - 6:00 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Badr, Ahmed, Jamal, Rakimul, Hasan.
+
+**Discussion:**
+
+- Issues with flutter installation in Raspberry Pi.
+- Unit testing task and to be completed.
+- Usability testing participants.
+
+
+## Meeting  with team: [ Thursday, January 20 @ 1:00 pm - 1:30 pm]
+
+**Attendee:**
+
+Shah, Deep, Mike, Mar, Hasan, Badr, Rakimul, Jamal.
+
+**Discussion:**
+
+- Solution for the flutter in the Raspberry Pi.
+- Mobile app building task.
+- Update Jira issues.
+- Code coverage report.
 
 
