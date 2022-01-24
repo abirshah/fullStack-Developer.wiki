@@ -114,7 +114,7 @@
    2. Research for the sprint-5 report.
    3. Potential change of Thursday meeting time.
 
-# Meeting with TA Monday, December 6, @ 4:30 pm to 5:30 pm.
+# Meeting with TA Monday, December 6 @ 4:30 pm to 5:30 pm.
 
 # Team meeting Thursday, December 9 @ 12:00 pm to 12:30 pm.
    1. UI prototype task progress.
@@ -131,3 +131,17 @@
    1. Implementation task progress.
    2. Powerpoint slides content.
    3. Sprint-5 report updates.
+
+# Team meeting Thursday, January 13 @ 1:00 pm to 1:30 pm.
+   1. Sprint-6 implementation task.
+   2. Release 2 report task.
+   3. User stories to be completed for sprint-6.
+
+# Team meeting Monday, January 17  @ 5:00 pm to 6:00 pm.
+   1. Release report progress.
+   2. Implementation progress.
+   3. Mobile app development.
+
+# Team meeting Thursday, January 20 @ 1:00 pm to 1:30 pm
+   1. Sprint-6 delivery progress.
+   2. Testing task progress.
