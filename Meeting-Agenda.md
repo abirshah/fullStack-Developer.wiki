@@ -145,3 +145,15 @@
 # Team meeting Thursday, January 20 @ 1:00 pm to 1:30 pm
    1. Sprint-6 delivery progress.
    2. Testing task progress.
+
+# Team meeting Monday, January 24 @ 5:00 pm to 6:00 pm
+   1. Sprint-6 delivery progress.
+   2. Powerpoint presentation.
+   3. Acceptance testing.
+
+# Team meeting Thursday, January 27 @ 1:00 pm to 1:00 pm
+   1. Report Progress. 
+   2. Powerpoint presentation guideline
+
+# Team meeting Monday, January 29 @ 2:00 pm to 2:30 pm
+   1. Final review.
