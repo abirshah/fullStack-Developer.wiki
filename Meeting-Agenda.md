@@ -155,5 +155,5 @@
    1. Report Progress. 
    2. Powerpoint presentation guideline
 
-# Team meeting Monday, January 29 @ 2:00 pm to 2:30 pm
+# Team meeting Saturday, January 29 @ 2:00 pm to 2:30 pm
    1. Final review.
