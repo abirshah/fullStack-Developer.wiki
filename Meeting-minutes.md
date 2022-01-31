@@ -583,3 +583,45 @@ Shah, Deep, Mike, Mar, Hasan, Badr, Rakimul, Jamal.
 - Code coverage report.
 
 
+## Meeting  with team: [ Monday, January 24 @ 5:00 pm - 6:00 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Hasan, Badr, Rakimul, Jamal,Ahmed.
+
+**Discussion:**
+
+- Sprint-6 report progress.
+- PowerPoint presentation content.
+- Acceptance testing procedure.
+- Unit testing requirements.
+
+## Meeting  with team: [ Thursday, January 27 @ 1:00 pm - 1:30 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Hasan, Rakimul, Jamal.
+
+**Discussion:**
+
+- Solution for the flutter in the Raspberry Pi.
+- What is done in the mobile app.
+- Update Jira issues.
+- Code coverage report.
+- Implementation task progress.
+
+## Meeting  with team: [ Saturday, January 29 @ 2:00 pm - 1:30 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Hasan, Rakimul, Jamal.
+
+**Discussion:**
+
+- Final review for the assigned task.
+- Presentation guideline.
+- Plan for next Sprint-7
+
+
+
+
