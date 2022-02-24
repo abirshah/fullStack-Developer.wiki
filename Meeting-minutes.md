@@ -610,7 +610,7 @@ Shah, Mike, Mar, Hasan, Rakimul, Jamal.
 - Code coverage report.
 - Implementation task progress.
 
-## Meeting  with team: [ Saturday, January 29 @ 2:00 pm - 1:30 pm]
+## Meeting  with team: [ Saturday, January 29 @ 2:00 pm - 2:30 pm]
 
 **Attendee:**
 
@@ -622,6 +622,65 @@ Shah, Mike, Mar, Hasan, Rakimul, Jamal.
 - Presentation guideline.
 - Plan for next Sprint-7
 
+## Meeting  with team: [ Thursdayday, February 4 @ 1:00 pm - 1:30 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Hasan, Rakimul, Jamal, Badr,Deep.
+
+**Discussion:**
+
+- Sprint-7 Jira user stories distribution.
+- Report update for Sprint-7.
+- Usability testing participant selection.
+- Train model for user cats and dogs.
+
+## Meeting  with team: [ Monday, February 7 @ 5:00 pm - 6:00 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Hasan, Ahmed, Badr.
+
+**Discussion:**
+
+- Review professor feedback.
+- Improvement task based on professor feedback.
+- End to end testing plan.
+
+## Meeting  with Stakeholdr [ Thursday, February 10 @ 1:00 pm - 1:30 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Hasan, Badr, Ahmed.
+
+**Discussion:**
+
+- Some corrections to the requirements.
+- Live demo for implemented features.
+- Acceptance test.
+- Runnign project on stakeholder's end.
+
+## Meeting  with team: [ Monday, February 14 @ 5:00 pm - 6:00 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Hasan, Rakimul, Deep, Badr, Ahmed.
+
+**Discussion:**
+
+- Update Jira task for Sprint-7
+- Perform usability testing.
+- Progress on report.
+- Progress on testing.
 
 
+## Meeting  with team: [ Thursday, February 17 @ 1:00 pm - 1:30 pm]
+
+**Attendee:**
+
+Shah, Deep.
+
+**Discussion:**
+
+- Meeting was canceld because not enough members.
 
