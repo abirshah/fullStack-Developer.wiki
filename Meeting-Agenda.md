@@ -157,3 +157,47 @@
 
 # Team meeting Saturday, January 29 @ 2:00 pm to 2:30 pm
    1. Final review.
+
+# Demo with Professor Tuesday, February 1 @ 2:30 pm to 3:30 pm.
+
+# Team meeting Thursday, February 3 @ 1:00 pm to 1:30 pm.
+   1. Sprint-7 planning.
+   2. Task distribution and assignment.
+
+# Team meeting Monday, February 14 @ 5:00 pm to 6:00 pm
+    1. Review professor feedback.
+    2. Sprint-7 report progress.
+    3. Jira task update.
+    4. Quality assurance report improvement.
+
+# Team meeting Thursday, February 17 @ 1:00 pm to 1:30 pm.
+    1. Sprint-8 planning. 
+    2. Powerpoint presentation content.
+    3. Task completed for Sprint-7.
+
+# Meeting with TA Monday, February 21 @ 4:30 pm to 5:30 pm.
+
+
+# Meeting with the team Thursday, February 24 @ 1:00 pm to 1:30 pm
+    1. Jira user stories to be completed in the sprint-8
+    2. Integration task.
+    3. Testing needs to be done for Sprint-8.
+    4. Assignment at user stories.
+
+
+# Meeting with the team Monday, February 28 @ 5 pm to 6 pm. 
+    1. Performance testing. 
+    2. Usability testing. 
+    3. Update report for Sprint-8.
+    4. Mobile app integration with backend. 
+    5. Update Jira task.
+
+# Meeting with the team Monday, March 7 @ 5 pm to 6 pm. 
+    1. Implementation progress.
+    2. Software testing progress.
+    3. Update Jira task.
+
+# Meeting with the team Thursday, March 10 @ 1:00 pm to 1:30 pm 
+    1. Powerpoint presentation.
+    2. Testing progress.
+    3. Sprint-8 report.
