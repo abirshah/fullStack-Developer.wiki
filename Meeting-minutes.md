@@ -658,7 +658,7 @@ Shah, Mike, Mar, Hasan, Badr, Ahmed.
 - Some corrections to the requirements.
 - Live demo for implemented features.
 - Acceptance test.
-- Runnign project on stakeholder's end.
+- Running project on stakeholder's end.
 
 ## Meeting  with team: [ Monday, February 14 @ 5:00 pm - 6:00 pm]
 
@@ -670,7 +670,7 @@ Shah, Mike, Mar, Hasan, Rakimul, Deep, Badr, Ahmed.
 
 - Update Jira task for Sprint-7
 - Perform usability testing.
-- Progress on report.
+- Progress on the report.
 - Progress on testing.
 
 
@@ -682,5 +682,74 @@ Shah, Deep.
 
 **Discussion:**
 
-- Meeting was canceld because not enough members.
+- Meeting was canceled because not enough members.
+
+## Meeting  with TA: [ Monday, February 21 @ 4:30 pm - 5:30 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Hasan, Deep, Badr, Ahmed, Jamal.
+
+**Discussion:**
+
+- Powerpoint presentation.
+- Q&A with TA.
+- TA asked teammates who are not participating in the task
+
+
+## Meeting  with TA: [ Monday, February 24 @ 4:30 pm - 5:30 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Deep, Badr, Ahmed, Jamal.
+
+**Discussion:**
+
+- Asked teammates to be assigned in the Jira user story task.
+- What are the tasks for integration for the mobile app.
+- Improving our quality assurance report.
+- How to do better system testing.
+- Progress of Raspberry Pi integration.
+
+## Meeting  with TA: [ Monday, February 28 @ 5:00 pm - 6:00 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Hasan, Deep, Badr, Ahmed, Badr, Jamal.
+
+**Discussion:**
+
+- Task is supposed to be completed during study break/
+- Plan software testing.
+
+
+
+## Meeting  with TA: [ Monday, March 7 @ 5:00 pm - 6:00 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Deep, Rakimul, Ahmed, Badr, Jamal.
+
+**Discussion:**
+
+- Progress of implementing the mobile app.
+- Integration with the endpoint.
+- Progress of Sprint-8 report.
+- Progress on testings.
+
+
+## Meeting  with TA: [ Monday, March 10 @ 1:00 pm - 1:15 pm]
+
+**Attendee:**
+
+Shah, Mike, Mar, Deep, Rakimul, Ahmed, Badr, Jamal.
+
+**Discussion:**
+
+- Progress of Sprint-8 report.
+- Progress on testings.
+- Performance testing.
+- Usability testing progress.
+- Powerpoint presentation slides content. 
+
 
